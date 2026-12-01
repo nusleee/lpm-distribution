@@ -1,11 +1,6 @@
 {
   "version": "1.0.0",
   "rss": "https://nusleee.github.io/lpm-distribution/news.xml",
-  "discord": {
-    "clientId": "<FILL IN OR REMOVE DISCORD OBJECT>",
-    "smallImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
-    "smallImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
-  },
   "servers": [
     {
       "id": "LPM-1.20.4",
