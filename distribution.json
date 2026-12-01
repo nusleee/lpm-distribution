@@ -1,0 +1,431 @@
+{
+  "version": "1.0.0",
+  "rss": "https://nusleee.github.io/lpm-distribution/news.xml",
+  "discord": {
+    "clientId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+    "smallImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+    "smallImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+  },
+  "servers": [
+    {
+      "id": "LPM-1.20.4",
+      "name": "LPM (Minecraft 1.20.4)",
+      "description": "LPM Running Minecraft 1.20.4 (Fabric v0.20.1)",
+      "icon": null,
+      "version": "1.0.0",
+      "address": "49.170.148.56:25565",
+      "minecraftVersion": "1.20.4",
+      "discord": {
+        "shortId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+        "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+        "largeImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+      },
+      "mainServer": true,
+      "autoconnect": true,
+      "modules": [
+        {
+          "id": "net.fabricmc:fabric-loader:0.20.1",
+          "name": "Fabric (fabric-loader)",
+          "type": "Fabric",
+          "artifact": {
+            "size": 1988880,
+            "MD5": "2e3dc8eebfde75fc8078c931090cd46f",
+            "url": "https://nusleee.github.io/lpm-distribution/repo/lib/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar"
+          },
+          "subModules": [
+            {
+              "id": "1.20.4-fabric-0.20.1",
+              "name": "Fabric (version.json)",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 2922,
+                "MD5": "4ea4166de406f45a5f503fc4c0c8ba47",
+                "url": "https://nusleee.github.io/lpm-distribution/repo/versions/1.20.4-fabric-0.20.1/1.20.4-fabric-0.20.1.json"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.10.1",
+              "name": "Fabric (asm)",
+              "type": "Library",
+              "artifact": {
+                "size": 126151,
+                "MD5": "9cb72080438acf27f2607002e1444a7b",
+                "url": "https://nusleee.github.io/lpm-distribution/repo/lib/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.10.1",
+              "name": "Fabric (asm-analysis)",
+              "type": "Library",
+              "artifact": {
+                "size": 35140,
+                "MD5": "6dd9011ec87f65e4b2e14e938c4118e4",
+                "url": "https://nusleee.github.io/lpm-distribution/repo/lib/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.10.1",
+              "name": "Fabric (asm-commons)",
+              "type": "Library",
+              "artifact": {
+                "size": 74840,
+                "MD5": "8eee0b1bdd046baf472eb83dd5e6bb44",
+                "url": "https://nusleee.github.io/lpm-distribution/repo/lib/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.10.1",
+              "name": "Fabric (asm-tree)",
+              "type": "Library",
+              "artifact": {
+                "size": 51958,
+                "MD5": "62541e1dc62331408ef31317555bf4fa",
+                "url": "https://nusleee.github.io/lpm-distribution/repo/lib/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.10.1",
+              "name": "Fabric (asm-util)",
+              "type": "Library",
+              "artifact": {
+                "size": 95628,
+                "MD5": "d0892ecb209867805e7d2418e5dc6c42",
+                "url": "https://nusleee.github.io/lpm-distribution/repo/lib/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
+              "name": "Fabric (sponge-mixin)",
+              "type": "Library",
+              "artifact": {
+                "size": 1551593,
+                "MD5": "5fd69fb11801c52d88a854ffe05eb839",
+                "url": "https://nusleee.github.io/lpm-distribution/repo/lib/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:intermediary:1.20.4",
+              "name": "Fabric (intermediary)",
+              "type": "Library",
+              "artifact": {
+                "size": 608319,
+                "MD5": "3a1cade1634c518db6147c9771686ea9",
+                "url": "https://nusleee.github.io/lpm-distribution/repo/lib/net/fabricmc/intermediary/1.20.4/intermediary-1.20.4.jar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "squeek.appleskin:appleskin:2.5.1+mc1.20.3@jar",
+          "name": "AppleSkin",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1077002,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/appleskin-fabric-mc1.20.3-2.5.1.jar",
+            "MD5": "60e559dd89ef9104af41449158634162"
+          }
+        },
+        {
+          "id": "net.darkhax:bookshelf:23.1.11@jar",
+          "name": "Bookshelf",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 298943,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/Bookshelf-Fabric-1.20.4-23.1.11.jar",
+            "MD5": "b680ceb8f7ede4449ebd53c9ac4e8f35"
+          }
+        },
+        {
+          "id": "generated.fabricmod:borderlessmining:1.1.9+1.20.2@jar",
+          "name": "Borderless Mining",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 121765,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/borderless-mining-1.1.9+1.20.2.jar",
+            "MD5": "61e8bd2c97237d33f4d4e306b015eb33"
+          }
+        },
+        {
+          "id": "dzwdz.chat_heads:chat_heads:0.15.1@jar",
+          "name": "Chat Heads",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 83946,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/chat_heads-0.15.1-fabric-1.20.4.jar",
+            "MD5": "ce0d97f2fcaeb7bbe92254d9ca54595f"
+          }
+        },
+        {
+          "id": "ezzenix.chatanimation:chatanimation:1.0.5@jar",
+          "name": "ChatAnimation",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 16345637,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/chatanimation-1.0.5.jar",
+            "MD5": "352e79d9617ed4adda0d3ba12936fef0"
+          }
+        },
+        {
+          "id": "shcm.shsupercm:citresewn:1.1.4+1.20.4@jar",
+          "name": "CIT Resewn",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 391814,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/citresewn-1.1.5+1.20.4.jar",
+            "MD5": "9707faa02b3d8e0d2c14b5c409dae4f7"
+          }
+        },
+        {
+          "id": "me.pepperbell:continuity:3.0.0+1.20.2@jar",
+          "name": "Continuity",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1016209,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/continuity-3.0.0+1.20.2.jar",
+            "MD5": "66c63db86b7fbc4fbb5a3816c124b03b"
+          }
+        },
+        {
+          "id": "net.darkhax:enchdesc:20.1.8@jar",
+          "name": "EnchantmentDescriptions",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 66005,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/EnchantmentDescriptions-Fabric-1.20.4-20.1.8.jar",
+            "MD5": "7292070706ad85a8b66e5a05dc52132e"
+          }
+        },
+        {
+          "id": "traben.entity_model_features:entity_model_features:3.0.17@jar",
+          "name": "Entity Model Features",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 497236,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/entity_model_features_1.20.4-fabric-3.0.17.jar",
+            "MD5": "ca4f44c2a767e2c52d8df43e12680b4c"
+          }
+        },
+        {
+          "id": "traben.entity_texture_features:entity_texture_features:7.0.13@jar",
+          "name": "Entity Texture Features",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 735687,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/entity_texture_features_1.20.4-fabric-7.0.13.jar",
+            "MD5": "c69a642c8499e1a634551b0bdb224fa6"
+          }
+        },
+        {
+          "id": "dev.tr7zw:entityculling:1.10.1@jar",
+          "name": "EntityCulling",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1575249,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/entityculling-fabric-1.10.1-mc1.20.4.jar",
+            "MD5": "3be42f9e3c56ae0174d542ac6460e398"
+          }
+        },
+        {
+          "id": "generated.fabricmod:fabric-api:0.97.3+1.20.4@jar",
+          "name": "Fabric API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2187523,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/fabric-api-0.97.3+1.20.4.jar",
+            "MD5": "03ed4ae378e68f42ccf05dbe97007793"
+          }
+        },
+        {
+          "id": "net.xolt:freecam:1.2.3@jar",
+          "name": "Freecam",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1083803,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/freecam-fabric-1.2.3+1.20.4.jar",
+            "MD5": "a8279e33b1fc7d23c539839a7cd600b7"
+          }
+        },
+        {
+          "id": "generated.fabricmod:immediatelyfast:1.5.4+1.20.4@jar",
+          "name": "ImmediatelyFast",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 354883,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/ImmediatelyFast-Fabric-1.5.4+1.20.4.jar",
+            "MD5": "202aa275bb2332fe3a1e30ef97be56ad"
+          }
+        },
+        {
+          "id": "link.infra:indium:1.0.31+mc1.20.4@jar",
+          "name": "Indium",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 105350,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/indium-1.0.31+mc1.20.4.jar",
+            "MD5": "86d20afc613763546f51452ef893be82"
+          }
+        },
+        {
+          "id": "generated.fabricmod:iris:1.7.2+mc1.20.4@jar",
+          "name": "Iris",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2703697,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/iris-1.7.2+mc1.20.4.jar",
+            "MD5": "fa3647d1891a719b268c636236d989c2"
+          }
+        },
+        {
+          "id": "snownee.jade:jade:13.3.1@jar",
+          "name": "Jade",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 587222,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/Jade-1.20.4-fabric-13.3.1.jar",
+            "MD5": "05c4597bdd78e0d194d76502c587df24"
+          }
+        },
+        {
+          "id": "mezz.jei:jei:17.3.1.5@jar",
+          "name": "Just Enough Items",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1131744,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/jei-1.20.4-fabric-17.3.1.5.jar",
+            "MD5": "6c7db5d7eb10fc60dcde04a3e63aa26c"
+          }
+        },
+        {
+          "id": "journeymap:journeymap:5.10.0@jar",
+          "name": "Journeymap",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 7209750,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/journeymap-1.20.4-5.10.0-fabric.jar",
+            "MD5": "51fd7c0a120638305365e6431bcbf602"
+          }
+        },
+        {
+          "id": "de.keksuccino:justzoom:2.0.0@jar",
+          "name": "Just Zoom",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 193004,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/justzoom_fabric_2.0.0_MC_1.20.4.jar",
+            "MD5": "72eb9b136889a2e6e636bf29b476ec1c"
+          }
+        },
+        {
+          "id": "de.keksuccino:konkrete:1.9.2@jar",
+          "name": "Konkrete",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 785596,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/konkrete_fabric_1.9.2_MC_1.20.4.jar",
+            "MD5": "5207d60a19db3a98d3be1c8cae732173"
+          }
+        },
+        {
+          "id": "com.hyfata.najoan:koreanpatch:1.9.5+mc1.20.4@jar",
+          "name": "Korean Patch",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 576133,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/koreanpatch-fabric-1.9.5+mc1.20.4.jar",
+            "MD5": "668a24acd6a00c118e6751f70b997897"
+          }
+        },
+        {
+          "id": "me.jellysquid.mods:lithium:0.12.1@jar",
+          "name": "Lithium",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 716022,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/lithium-fabric-mc1.20.4-0.12.1.jar",
+            "MD5": "83da6729d5402dc42eca740a96f97346"
+          }
+        },
+        {
+          "id": "com.terraformersmc:modmenu:9.2.0@jar",
+          "name": "Mod Menu",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 963019,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/modmenu-9.2.0.jar",
+            "MD5": "f8008ee81dd401a441bd20f41e43fca2"
+          }
+        },
+        {
+          "id": "yalter.mousetweaks:mousetweaks:2.26@jar",
+          "name": "Mouse Tweaks",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 77943,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/MouseTweaks-fabric-mc1.20-2.26.jar",
+            "MD5": "3138c776d370c90603938eb54d17469a"
+          }
+        },
+        {
+          "id": "com.replaymod.core:replaymod:1.20.4-2.6.23@jar",
+          "name": "Replay Mod",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 14804940,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/replaymod-1.20.4-2.6.23.jar",
+            "MD5": "30a64daf17749f1e604d6f614869cac5"
+          }
+        },
+        {
+          "id": "me.jellysquid.mods:sodium:0.5.8+mc1.20.4@jar",
+          "name": "Sodium",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 949085,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/sodium-fabric-0.5.8+mc1.20.4.jar",
+            "MD5": "d7753a50ca37f50abb10465a9a425dac"
+          }
+        },
+        {
+          "id": "generated.fabricmod:ukulib:1.1.2+1.20.4@jar",
+          "name": "Ukulib",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 257284,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/ukulib-1.1.2+1.20.4.jar",
+            "MD5": "f022aef9a4d441c63de6bd8079132c62"
+          }
+        },
+        {
+          "id": "generated.fabricmod:ukus-armor-hud:0.4.2+mc1.20.3@jar",
+          "name": "Uku's Armor HUD",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 30369,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/ukus-armor-hud-0.4.2+mc1.20.3.jar",
+            "MD5": "094f5d3e01ae5f647735692766f7d18a"
+          }
+        },
+        {
+          "id": "de.maxhenkel:voicechat:1.20.4-2.5.22@jar",
+          "name": "Simple Voice Chat",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 8147474,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/voicechat-fabric-1.20.4-2.5.22.jar",
+            "MD5": "5217d3b088200ebac7fbb7f3e41087ef"
+          }
+        },
+        {
+          "id": "dev.isxander.yacl3.platform:yet_another_config_lib_v3:3.6.6+1.20.4-fabric@jar",
+          "name": "YetAnotherConfigLib",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1115393,
+            "url": "https://nusleee.github.io/lpm-distribution/servers/LPM-1.20.4/fabricmods/required/yet_another_config_lib_v3-3.6.6+1.20.4-fabric.jar",
+            "MD5": "ea088a760f3d6c1b2b60c4fcab13e474"
+          }
+        }
+      ]
+    }
+  ]
+}
